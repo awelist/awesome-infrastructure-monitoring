@@ -32,6 +32,7 @@ Open-source time-series databases, telemetry collection agents, and metric scrap
 - [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics) — Fast, cost-effective, and scalable open-source time-series database and monitoring solution.
 - [Telegraf](https://github.com/influxdata/telegraf) — Plugin-driven server agent for collecting, processing, aggregating, and writing metrics from system sensors and services.
 - [Netdata](https://github.com/netdata/netdata) — High-fidelity, real-time infrastructure monitoring agent providing instant visibility into system metrics and container stats.
+- [Upwatchly Metrics Agent](https://github.com/upWatchly/metrics-agent) — Go agent that sends CPU, memory, disk and network metrics from Linux and Windows hosts to Upwatchly.
 
 ## Visualization & Dashboards
 
