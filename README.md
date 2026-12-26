@@ -63,6 +63,7 @@ Tracing backends, application performance monitoring (APM) tools, and OpenTeleme
 
 - [Alertmanager](https://github.com/prometheus/alertmanager) — Handles alerts sent by client applications such as Prometheus server, handling deduplication, grouping, and notification routing.
 - [Keep](https://github.com/keephq/keep) — Open-source AIOps and alert management platform connecting alert sources into consolidated incident pipelines.
+- [Process Notify Agent](https://github.com/upWatchly/process-notify-agent) – Send Docker container exits, restarts and health changes to Telegram.
 
 ## Related Awesome Lists
 
